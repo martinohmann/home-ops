@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ghcr.io/martinohmann/kubernetes-schemas
-              tag: latest@sha256:664432274495885e23b87cb09b063d8718ece3c9613c55d01e4eb50382ade080
+              tag: latest@sha256:6ad991eb6db070c3900c0c2a2839ad220265333a4d2a5e05503e21397e7898e8
             probes:
               liveness:
                 enabled: true
