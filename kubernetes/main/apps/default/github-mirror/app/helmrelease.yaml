@@ -43,7 +43,7 @@ spec:
                   name: *app
             image:
               repository: ghcr.io/martinohmann/scm-migrator
-              tag: latest@sha256:ce364270b344ca47e8981789d9c306219c4e5dab87da8bf243d01f822736ee33
+              tag: latest@sha256:ebbdc59f635803811bfbbf3932368c4c152765d37c473a80eb4bb00f45347b6e
             args:
               - migrate
               - github-to-gitea
