@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ghcr.io/unpoller/unpoller
-              tag: v5.10.2@sha256:1bd77eecb10f00c2f57d33a63fc1b3ccca73f3b5f0a9d13d2f9ab467e32bd6fb
+              tag: v5.15.1@sha256:cbb873ed8d234f317f605e0ed507ae0d2e809fdccbf928cf03ffdc8bb2524f2e
             env:
               UP_UNIFI_DEFAULT_URL: https://unifi.18b.lan
               UP_UNIFI_DEFAULT_VERIFY_SSL: false
